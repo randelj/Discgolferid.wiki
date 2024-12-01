@@ -1,40 +1,12 @@
-Discgolfi Algajatele
-
-Tere tulemast Discgolfi algajate juhendisse! Selle lehe eesmärk on pakkuda põhjalikku ülevaadet discgolfist, visketehnikatest ning erinevatest ketastest. Veebilehelt leiad infot spordiala kohta, mis on kasulik nii algajatele kui ka neile, kes soovivad oma oskusi täiendada.
+Sissejuhatus discgolfi
+ 
+Selle lehe eesmärk on pakkuda lihtne tutvustus discgolfi. Veebilehelt leiad infot reeglite, ketaste ja sõnavara kohta.
 
 Koduleht
 
-Discgolfi lühitutvustus ja ajalugu
-Kodulehelt leiad põhiteabe discgolfi kohta ning natuke selle ala ajaloost. Tutvustuses on illustreerivad pildid, mis annavad visuaalse ülevaate mängust ja varustusest.
+Kodulehel on lühike ülevaade discgolfist, miks seda mängida, kuidas mäng välja näeb ja kellele mäng sobib. Kodulehelt on võimalik liikuda kahele alamlehele:
 
-Kodulehelt on võimalik liikuda kahele alamlehele:
+Sõnavara ja släng: Väike aabits neile, kes pole varem discgolfiga kokku puutunud ja soovivad õppida termineid ja slänge.
+Kettajuhend – Tutvustus ketastest ja juhised, milliseid kettaid valida vastavalt oma oskuste tasemele ja rajale.
 
-Visketehnika – Ülevaade erinevatest visketehnikatest ja näpunäited, kuidas neid praktikas kasutada.
-Kettajuhend – Tutvustus discgolfi ketastest ja juhised, milliseid kettaid valida vastavalt oma oskuste tasemele ja mängustiilile.
-Visketehnika
-
-Algajate visketehnika juhend
-Visketehnika on discgolfis väga oluline. Siin leiad peamised visketehnikad ja samm-sammulised juhised, et aidata sul viskekiirust ja täpsust parandada.
-
-Visketüübid:
-
-Käe alt visked (Backhand) – Kõige tavalisem visketehnika, mida kasutatakse enamasti pikkade visete jaoks.
-Pealtkäe visked (Forehand) – Hea valik keerukamates olukordades, näiteks kui on vaja visata kettast ümber takistuste.
-Puterdamine (Putting) – Täpne viskeviis, mida kasutatakse korvi lähedal punktide teenimiseks.
-Kettajuhend
-
-Kettatüübid ja nende omadused
-Discgolfile on iseloomulikud mitmed kettatüübid, millest igaühel on erinevad omadused ja eesmärgid. Sellel lehel tutvustame algajatele sobivaid kettaid ja anname nõu, kuidas kettaid valida vastavalt mängustiilile.
-
-Kettakategooriad:
-
-Draiverid – Pikamaa visked, mis sobivad eelkõige suuremate vahemaade katmiseks.
-Fairway kettad – Keskmise pikkusega visked, mis pakuvad rohkem kontrolli.
-Putterid – Sobivad täpseks lähedal asuvate korvide tabamiseks ja mängulõpetuseks.
-Kasulikud Lingid ja Lisainformatsioon
-
-Lisainfot discgolfi kohta, harjutusvideosid ja algajatele mõeldud nippe leiad järgmiste linkide alt:
-
-Discgolfi ametlik koduleht – PDGA (Professional Disc Golf Association) veebileht
-Discgolfi harjutusvideod – YouTube'i kanalid ja videod discgolfi tehnikate kohta
-Seda juhendit on võimalik jooksvalt täiendada vastavalt mängijate tagasisidele ja uutele küsimustele. Soovime kõigile rõõmsaid ja täpseid viskeid discgolfirajal!
+Otsustasime teha lehekülje discgolfist, kuna tegeleme selle alaga ise ka ja usume, et lehekülg on abiks neile, kes soovivad ka mängimist alustada. Eestikeelseid discgolfi lehekülgi on vähe, ja need mis on kipuvad olema natuke liiga keerulised algajatele. Meie lehe eesmärk on tutvustada discgolfi neile, kes pole varem alaga kokku puutunud. Eriti kasulik on meie sõnavara ja slängi lehekülg, kuna taolist eesti keelset mujalt ei leidu. 
